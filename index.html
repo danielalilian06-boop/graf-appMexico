@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bandera de México</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Bandera de México</h1>
+    <p class="subtitle">Esperanza, Unidad y la Sangre de nuestros héroes nacionales</p>
+    
+
+    <!-- Bandera -->
+    <section class="flag">
+      <div class="stripe" id="left">
+        <p>Esperanza<br><span id="hexLeft">#008000</span></p>
+      </div>
+      <div class="stripe" id="center">
+        <p>Unidad<br><span id="hexCenter">#FFFFFF</span></p>
+      </div>
+      <div class="stripe" id="right">
+        <p>Sangre de nuestros héroes<br><span id="hexRight">#800000</span></p>
+      </div>
+    </section>
+
+    <!-- Controles -->
+    <section class="controls">
+      <div class="control">
+        <h2>Verde</h2>
+        <input type="range" id="sliderLeft" min="50" max="150" value="100">
+      </div>
+      <div class="control">
+        <h2>Blanco</h2>
+        <input type="range" id="sliderCenter" min="50" max="150" value="100">
+      </div>
+      <div class="control">
+        <h2>Rojo</h2>
+        <input type="range" id="sliderRight" min="50" max="150" value="100">
+      </div>
+    </section>
+
+    <button id="reset">Restaurar colores oficiales</button>
+  </main>
+  <p class="my-name">
+    Daniela Lilian Gomez Perez 23200141
+        Cristina Butanda Carrillo 23200138</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
